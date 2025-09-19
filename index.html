@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Gallery | Online Quiz Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main-bg">
+    <section id="landing" class="landing-container">
+      <h1 class="landing-title">Quiz Gallery</h1>
+      <p class="landing-desc">
+        Test your knowledge and explore your interests with quizzes across many categories! 
+        From health and lifestyle to business and finance, from fashion and beauty to travel and culture, 
+        there's a quiz for everyone. Discover new passions, improve your skills, or simply have fun testing your knowledge.
+      </p>
+      <button id="start-btn" class="start-btn">Start Quiz</button>
+    </section>
+
+    <section id="category-section" class="hidden category-container">
+      <h2 class="category-title">Select a Category</h2>
+      <p class="category-desc">Choose a quiz category:</p>
+      <div class="categories">
+        <button class="category-btn" data-category="Business">Business</button>
+        <button class="category-btn" data-category="Finance">Finance</button>
+        <button class="category-btn" data-category="Coding">Coding</button>
+        <button class="category-btn" data-category="Engineering">Engineering</button>
+      </div>
+    </section>
+
+    <section id="quiz-section" class="hidden">
+      <!-- Quiz UI is injected dynamically -->
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
