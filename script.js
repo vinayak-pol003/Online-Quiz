@@ -65,6 +65,12 @@ document.getElementById('start-btn').onclick = function() {
   document.getElementById('category-section').classList.remove('hidden');
 };
 
+// BACK TO LANDING
+document.getElementById('back-to-landing').onclick = function() {
+  document.getElementById('category-section').classList.add('hidden');
+  document.getElementById('landing').classList.remove('hidden');
+};
+
 // CATEGORY -> QUIZ
 document.querySelectorAll('.category-btn').forEach(btn => {
   btn.onclick = function() {
@@ -75,6 +81,7 @@ document.querySelectorAll('.category-btn').forEach(btn => {
       document.getElementById('quiz-section').classList.remove('hidden');
       document.getElementById('quiz-section').innerHTML = `
         <div class="quiz-container">
+          <button id="back-to-category" class="back-btn">Back</button>
           <h1 class="app-title">${btn.dataset.category} Quiz</h1>
           <div id="timer" class="timer"></div>
           <div id="question-container"></div>
@@ -83,8 +90,24 @@ document.querySelectorAll('.category-btn').forEach(btn => {
         </div>
       `;
       loadCategory(btn.dataset.category);
+      // BACK TO CATEGORY
+      document.getElementById('back-to-category').onclick = function() {
+        clearInterval(timer);
+        document.getElementById('quiz-section').classList.add('hidden');
+        document.getElementById('category-section').classList.remove('hidden');
+      };
     }, 350);
   };
+});
+
+// SIDEBAR TOGGLE
+const sidebarToggleBtn = document.getElementById('sidebar-toggle');
+const sidebar = document.querySelector('.sidebar');
+const mainBg = document.querySelector('.main-bg');
+
+sidebarToggleBtn.addEventListener('click', () => {
+  sidebar.classList.toggle('hidden');
+  mainBg.classList.toggle('sidebar-hidden');
 });
 
 // LOAD SELECTED CATEGORY'S QUESTIONS

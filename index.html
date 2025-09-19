@@ -7,6 +7,21 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <nav class="navbar">
+    <div class="logo">Quizi Goo</div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+    <button id="sidebar-toggle" class="sidebar-toggle">☰</button>
+  </nav>
+  <div class="sidebar">
+    <h3>learning Platform</h3>
+    <p>Welcome to Quiz Gallery!</p>
+    <p>Explore various quiz categories and test your knowledge.</p>
+    <p>Have fun learning!</p>
+  </div>
   <div class="main-bg">
     <section id="landing" class="landing-container">
       <h1 class="landing-title">Quiz Gallery</h1>
@@ -19,6 +34,7 @@
     </section>
 
     <section id="category-section" class="hidden category-container">
+      <button id="back-to-landing" class="back-btn">Back</button>
       <h2 class="category-title">Select a Category</h2>
       <p class="category-desc">Choose a quiz category:</p>
       <div class="categories">
