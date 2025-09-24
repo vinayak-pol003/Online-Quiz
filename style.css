@@ -321,9 +321,210 @@ html, body {
   margin-top: 24px;
 }
 
+/* REGISTRATION SECTION */
+.registration-container {
+  max-width: 580px;
+  margin: auto;
+  text-align: center;
+  padding: 3vw 3vw;
+  background: rgba(255,255,255,0.98);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(30, 60, 114, 0.08);
+  animation: pop-in 0.8s cubic-bezier(.5,1.5,.5,1) both;
+  position: relative;
+}
+
+.registration-title {
+  margin-bottom: 18px;
+  font-size: 2.2em;
+  color: #2a5298;
+  font-weight: 700;
+}
+
+.registration-desc {
+  font-size: 1.1em;
+  color: #444;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.registration-form {
+  text-align: left;
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  color: #2a5298;
+  font-weight: 600;
+  font-size: 0.95em;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e0e7ef;
+  border-radius: 8px;
+  font-size: 1em;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #2a5298;
+  box-shadow: 0 0 0 3px rgba(42, 82, 152, 0.1);
+}
+
+.submit-btn {
+  background: linear-gradient(90deg,#1e3c72 0%, #e91e63 100%);
+  color: #fff;
+  border: none;
+  border-radius: 15px;
+  padding: 14px 36px;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.24s, transform 0.17s;
+  box-shadow: 0 2px 12px #2a52980a;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background: #e91e63;
+  transform: scale(1.02);
+}
+
+/* DIFFICULTY SECTION */
+.difficulty-container {
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+  padding: 4vw 3vw;
+  background: rgba(255,255,255,0.98);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(30, 60, 114, 0.08);
+  animation: pop-in 0.8s cubic-bezier(.5,1.5,.5,1) both;
+  position: relative;
+}
+
+.difficulty-title {
+  margin-bottom: 18px;
+  font-size: 2.2em;
+  color: #2a5298;
+  font-weight: 700;
+}
+
+.difficulty-desc {
+  font-size: 1.1em;
+  color: #444;
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+
+.difficulties {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.difficulty-btn {
+  background: linear-gradient(90deg,#1e3c72 0%, #e91e63 100%);
+  color: #fff;
+  border: none;
+  border-radius: 15px;
+  padding: 16px 40px;
+  font-size: 1.15em;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: background 0.24s, transform 0.17s;
+  box-shadow: 0 2px 12px #2a52980a;
+  min-width: 140px;
+}
+
+.difficulty-btn:hover, .difficulty-btn.selected {
+  background: #e91e63;
+  transform: scale(1.08);
+}
+
+/* INFO SECTION */
+.info-container {
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+  padding: 4vw 3vw;
+  background: rgba(255,255,255,0.98);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(30, 60, 114, 0.08);
+  animation: pop-in 0.8s cubic-bezier(.5,1.5,.5,1) both;
+  position: relative;
+}
+
+.info-title {
+  margin-bottom: 18px;
+  font-size: 2.2em;
+  color: #2a5298;
+  font-weight: 700;
+}
+
+.info-desc {
+  font-size: 1.1em;
+  color: #444;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.info-content {
+  text-align: left;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.info-content p {
+  margin-bottom: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.info-content ul {
+  margin-bottom: 20px;
+  padding-left: 20px;
+}
+
+.info-content li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* Enhanced form styling */
+.form-group input::placeholder {
+  color: #999;
+}
+
+.form-group input:focus::placeholder {
+  color: #ccc;
+}
+
+/* Responsive adjustments for new sections */
 @media (max-width:520px) {
   .landing-title { font-size: 2em; }
   .landing-desc { font-size: 1em; }
   .landing-container { padding: 22px 2vw; }
   .quiz-container { width: 98vw; padding: 18px 4vw; }
+  .registration-container { max-width: 90vw; padding: 6vw 4vw; }
+  .difficulty-container { max-width: 90vw; padding: 6vw 4vw; }
+  .info-container { max-width: 90vw; padding: 6vw 4vw; }
+  .difficulties { gap: 15px; }
+  .difficulty-btn { min-width: 120px; padding: 14px 30px; font-size: 1em; }
 }
